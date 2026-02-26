@@ -1,0 +1,33 @@
+if(sessionStorage.getItem("adminLogin")!=="true"){
+  location.href="login.html";
+}
+
+let orders = JSON.parse(localStorage.getItem("orderHistory")) || [];
+let list = document.getElementById("admin-order-list");
+
+function render(){
+  list.innerHTML = orders.map((order,index)=>`
+    <div class="admin-card">
+      <h3>${order.id}</h3>
+      <p>${order.date}</p>
+
+      <select onchange="changeStatus(${index}, this.value)">
+        <option ${order.status==="Chờ xác nhận"?"selected":""}>Chờ xác nhận</option>
+        <option ${order.status==="Đã xác nhận"?"selected":""}>Đã xác nhận</option>
+        <option ${order.status==="Đang giao"?"selected":""}>Đang giao</option>
+        <option ${order.status==="Hoàn thành"?"selected":""}>Hoàn thành</option>
+        <option ${order.status==="Đã hủy"?"selected":""}>Đã hủy</option>
+      </select>
+
+      <h4>${order.total.toLocaleString()} VNĐ</h4>
+    </div>
+  `).join("");
+}
+
+function changeStatus(index,value){
+  orders[index].status=value;
+  localStorage.setItem("orderHistory",JSON.stringify(orders));
+  render();
+}
+
+render();

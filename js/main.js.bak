@@ -1,0 +1,24 @@
+let phones = JSON.parse(localStorage.getItem("phones"));
+let list = document.getElementById("product-list");
+
+function render(data) {
+  list.innerHTML = data.map(p => `
+    <div class="card">
+      <img src="${p.image}">
+      <h3>${p.name}</h3>
+      <p class="price">${p.price.toLocaleString()} VNĐ</p>
+      <p>${p.ram} - ${p.storage}</p>
+      <a href="detail.html?id=${p.id}">Xem chi tiết</a>
+    </div>
+  `).join("");
+}
+
+render(phones);
+
+function sortByPrice() {
+  let v = sortPrice.value;
+  let arr = [...phones];
+  if (v === "asc") arr.sort((a,b)=>a.price-b.price);
+  if (v === "desc") arr.sort((a,b)=>b.price-a.price);
+  render(arr);
+}

@@ -1,0 +1,9 @@
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let total = 0;
+
+cart.forEach(p => {
+  cart-list.innerHTML += `<p>${p.name} - ${p.price.toLocaleString()} VNĐ</p>`;
+  total += p.price;
+});
+
+document.getElementById("total").innerText = total.toLocaleString();

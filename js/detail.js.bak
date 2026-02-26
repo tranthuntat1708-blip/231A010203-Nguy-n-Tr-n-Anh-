@@ -1,0 +1,19 @@
+let id = new URLSearchParams(location.search).get("id");
+let phones = JSON.parse(localStorage.getItem("phones"));
+let phone = phones.find(p => p.id == id);
+
+image.src = phone.image;
+name.innerText = phone.name;
+price.innerText = phone.price.toLocaleString()+" VNĐ";
+screen.innerText = phone.screen;
+chip.innerText = phone.chip;
+ram.innerText = phone.ram;
+storage.innerText = phone.storage;
+battery.innerText = phone.battery;
+
+function addToCart() {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push(phone);
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert("Đã thêm vào giỏ!");
+}

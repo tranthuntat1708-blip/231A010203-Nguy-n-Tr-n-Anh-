@@ -1,0 +1,29 @@
+let phones = JSON.parse(localStorage.getItem("phones"));
+
+function render() {
+  admin-list.innerHTML = phones.map((p,i)=>`
+    <li>${p.name} 
+      <button onclick="remove(${i})">Xóa</button>
+    </li>
+  `).join("");
+}
+render();
+
+function add() {
+  phones.push({
+    id: Date.now(),
+    name: name.value,
+    price: Number(price.value),
+    image: "images/default.jpg",
+    ram:"8GB", storage:"128GB",
+    screen:"", chip:"", battery:""
+  });
+  localStorage.setItem("phones", JSON.stringify(phones));
+  render();
+}
+
+function remove(i) {
+  phones.splice(i,1);
+  localStorage.setItem("phones", JSON.stringify(phones));
+  render();
+}
