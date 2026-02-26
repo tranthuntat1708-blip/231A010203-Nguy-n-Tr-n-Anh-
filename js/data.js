@@ -1,163 +1,167 @@
 if (!localStorage.getItem("phones")) {
 
   const phones = [
+
+    // ================= APPLE =================
     {
-  // ================= APPLE =================
-  {
-    id: 1,
-    name: "iPhone 15",
-    brand: "Apple",
-    price: 25000000,
-    image: "images/iphone15.jpg",
-    description: "Điện thoại cao cấp mới nhất của Apple",
-    specs: {
-      "Màn hình": "OLED 6.1 inch",
-      "Chip": "Apple A16 Bionic",
-      "RAM": "6GB",
-      "Bộ nhớ": "128GB",
-      "Pin": "3349 mAh"
-    }
-  },
-  {
-    id: 2,
-    name: "iPhone 15 Pro Max",
-    brand: "Apple",
-    price: 33000000,
-    image: "images/iphone15pm.jpg",
-    description: "Phiên bản cao cấp nhất, hiệu năng mạnh",
-    specs: {
-      "Màn hình": "OLED 6.7 inch 120Hz",
-      "Chip": "Apple A17 Pro",
-      "RAM": "8GB",
-      "Bộ nhớ": "256GB",
-      "Pin": "4422 mAh"
-    }
-  },
-  {
-    id: 3,
-    name: "iPhone 14 Pro",
-    brand: "Apple",
-    price: 23000000,
-    image: "images/iphone14pro.jpg",
-    description: "Dynamic Island, camera 48MP",
-    specs: {
-      "Màn hình": "OLED 6.1 inch 120Hz",
-      "Chip": "Apple A16 Bionic",
-      "RAM": "6GB",
-      "Bộ nhớ": "128GB",
-      "Pin": "3200 mAh"
-    }
-  },
+      id: 1,
+      name: "iPhone 15",
+      brand: "Apple",
+      price: 25000000,
+      image: "images/iphone15.jpg",
+      description: "Điện thoại cao cấp mới nhất của Apple",
+      specs: {
+        "Màn hình": "OLED 6.1 inch",
+        "Chip": "Apple A16 Bionic",
+        "RAM": "6GB",
+        "Bộ nhớ": "128GB",
+        "Pin": "3349 mAh"
+      }
+    },
+    {
+      id: 2,
+      name: "iPhone 15 Pro Max",
+      brand: "Apple",
+      price: 33000000,
+      image: "images/iphone15pm.jpg",
+      description: "Phiên bản cao cấp nhất, hiệu năng mạnh",
+      specs: {
+        "Màn hình": "OLED 6.7 inch 120Hz",
+        "Chip": "Apple A17 Pro",
+        "RAM": "8GB",
+        "Bộ nhớ": "256GB",
+        "Pin": "4422 mAh"
+      }
+    },
+    {
+      id: 3,
+      name: "iPhone 14 Pro",
+      brand: "Apple",
+      price: 23000000,
+      image: "images/iphone14pro.jpg",
+      description: "Dynamic Island, camera 48MP",
+      specs: {
+        "Màn hình": "OLED 6.1 inch 120Hz",
+        "Chip": "Apple A16 Bionic",
+        "RAM": "6GB",
+        "Bộ nhớ": "128GB",
+        "Pin": "3200 mAh"
+      }
+    },
 
-  // ================= SAMSUNG =================
-  {
-    id: 4,
-    name: "Samsung Galaxy S24",
-    brand: "Samsung",
-    price: 22000000,
-    image: "images/s24.jpg",
-    description: "Flagship Android cao cấp",
-    specs: {
-      "Màn hình": "AMOLED 6.2 inch 120Hz",
-      "Chip": "Snapdragon 8 Gen 3",
-      "RAM": "8GB",
-      "Bộ nhớ": "256GB",
-      "Pin": "4000 mAh"
-    }
-  },
-  {
-    id: 5,
-    name: "Samsung Galaxy S23 FE",
-    brand: "Samsung",
-    price: 14000000,
-    image: "images/s23fe.jpg",
-    description: "Phiên bản Fan Edition",
-    specs: {
-      "Màn hình": "AMOLED 6.4 inch 120Hz",
-      "Chip": "Exynos 2200",
-      "RAM": "8GB",
-      "Bộ nhớ": "128GB",
-      "Pin": "4500 mAh"
-    }
-  },
-  {
-    id: 6,
-    name: "Samsung Galaxy A54",
-    brand: "Samsung",
-    price: 8500000,
-    image: "images/a54.jpg",
-    description: "Tầm trung pin trâu",
-    specs: {
-      "Màn hình": "AMOLED 6.4 inch 120Hz",
-      "Chip": "Exynos 1380",
-      "RAM": "8GB",
-      "Bộ nhớ": "128GB",
-      "Pin": "5000 mAh"
-    }
-  },
+    // ================= SAMSUNG =================
+    {
+      id: 4,
+      name: "Samsung Galaxy S24",
+      brand: "Samsung",
+      price: 22000000,
+      image: "images/s24.jpg",
+      description: "Flagship Android cao cấp",
+      specs: {
+        "Màn hình": "AMOLED 6.2 inch 120Hz",
+        "Chip": "Snapdragon 8 Gen 3",
+        "RAM": "8GB",
+        "Bộ nhớ": "256GB",
+        "Pin": "4000 mAh"
+      }
+    },
+    {
+      id: 5,
+      name: "Samsung Galaxy S23 FE",
+      brand: "Samsung",
+      price: 14000000,
+      image: "images/s23fe.jpg",
+      description: "Phiên bản Fan Edition",
+      specs: {
+        "Màn hình": "AMOLED 6.4 inch 120Hz",
+        "Chip": "Exynos 2200",
+        "RAM": "8GB",
+        "Bộ nhớ": "128GB",
+        "Pin": "4500 mAh"
+      }
+    },
+    {
+      id: 6,
+      name: "Samsung Galaxy A54",
+      brand: "Samsung",
+      price: 8500000,
+      image: "images/a54.jpg",
+      description: "Tầm trung pin trâu",
+      specs: {
+        "Màn hình": "AMOLED 6.4 inch 120Hz",
+        "Chip": "Exynos 1380",
+        "RAM": "8GB",
+        "Bộ nhớ": "128GB",
+        "Pin": "5000 mAh"
+      }
+    },
 
-  // ================= XIAOMI =================
-  {
-    id: 7,
-    name: "Xiaomi 13",
-    brand: "Xiaomi",
-    price: 15000000,
-    image: "images/xiaomi13.jpg",
-    description: "Hiệu năng mạnh, camera tốt",
-    specs: {
-      "Màn hình": "AMOLED 6.36 inch 120Hz",
-      "Chip": "Snapdragon 8 Gen 2",
-      "RAM": "8GB",
-      "Bộ nhớ": "256GB",
-      "Pin": "4500 mAh"
+    // ================= XIAOMI =================
+    {
+      id: 7,
+      name: "Xiaomi 13",
+      brand: "Xiaomi",
+      price: 15000000,
+      image: "images/xiaomi13.jpg",
+      description: "Hiệu năng mạnh, camera tốt",
+      specs: {
+        "Màn hình": "AMOLED 6.36 inch 120Hz",
+        "Chip": "Snapdragon 8 Gen 2",
+        "RAM": "8GB",
+        "Bộ nhớ": "256GB",
+        "Pin": "4500 mAh"
+      }
+    },
+    {
+      id: 8,
+      name: "Xiaomi 13T",
+      brand: "Xiaomi",
+      price: 11000000,
+      image: "images/xiaomi13t.jpg",
+      description: "Camera Leica, màn hình đẹp",
+      specs: {
+        "Màn hình": "AMOLED 6.67 inch 144Hz",
+        "Chip": "Dimensity 8200",
+        "RAM": "8GB",
+        "Bộ nhớ": "256GB",
+        "Pin": "5000 mAh"
+      }
+    },
+    {
+      id: 9,
+      name: "Redmi Note 13 Pro",
+      brand: "Xiaomi",
+      price: 7500000,
+      image: "images/redmi13pro.jpg",
+      description: "Camera 200MP nổi bật",
+      specs: {
+        "Màn hình": "AMOLED 6.67 inch 120Hz",
+        "Chip": "Snapdragon 7s Gen 2",
+        "RAM": "8GB",
+        "Bộ nhớ": "256GB",
+        "Pin": "5100 mAh"
+      }
+    },
+    {
+      id: 10,
+      name: "Redmi 12",
+      brand: "Xiaomi",
+      price: 4000000,
+      image: "images/redmi12.jpg",
+      description: "Giá rẻ cho sinh viên",
+      specs: {
+        "Màn hình": "IPS LCD 6.79 inch",
+        "Chip": "Helio G88",
+        "RAM": "4GB",
+        "Bộ nhớ": "128GB",
+        "Pin": "5000 mAh"
+      }
     }
-  },
-  {
-    id: 8,
-    name: "Xiaomi 13T",
-    brand: "Xiaomi",
-    price: 11000000,
-    image: "images/xiaomi13t.jpg",
-    description: "Camera Leica, màn hình đẹp",
-    specs: {
-      "Màn hình": "AMOLED 6.67 inch 144Hz",
-      "Chip": "Dimensity 8200",
-      "RAM": "8GB",
-      "Bộ nhớ": "256GB",
-      "Pin": "5000 mAh"
-    }
-  },
-  {
-    id: 9,
-    name: "Redmi Note 13 Pro",
-    brand: "Xiaomi",
-    price: 7500000,
-    image: "images/redmi13pro.jpg",
-    description: "Camera 200MP nổi bật",
-    specs: {
-      "Màn hình": "AMOLED 6.67 inch 120Hz",
-      "Chip": "Snapdragon 7s Gen 2",
-      "RAM": "8GB",
-      "Bộ nhớ": "256GB",
-      "Pin": "5100 mAh"
-    }
-  },
-  {
-    id: 10,
-    name: "Redmi 12",
-    brand: "Xiaomi",
-    price: 4000000,
-    image: "images/redmi12.jpg",
-    description: "Giá rẻ cho sinh viên",
-    specs: {
-      "Màn hình": "IPS LCD 6.79 inch",
-      "Chip": "Helio G88",
-      "RAM": "4GB",
-      "Bộ nhớ": "128GB",
-      "Pin": "5000 mAh"
-    }
-  },
 
+  ];
+
+  localStorage.setItem("phones", JSON.stringify(phones));
+}
   // ================= OPPO =================
   {
     id: 11,
